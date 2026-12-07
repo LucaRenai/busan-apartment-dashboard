@@ -18,7 +18,7 @@ import streamlit as st
 pd.set_option("styler.render.max_elements", 2_000_000)
 
 CACHE_FILE_PATH = "busan_kakao_vworld_coords_cache.json"
-SAMPLE_FILE_NAME = "인디사 프로젝트 Python Code 및 Data /Project Data.xlsx"
+SAMPLE_FILE_NAME = "Project Data.xlsx"
 
 
 def _resolve_sample_file_path() -> str:
