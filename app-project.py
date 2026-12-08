@@ -532,6 +532,13 @@ def inject_custom_css(is_dark: bool) -> None:
             overflow: hidden !important;
             pointer-events: none !important;
         }
+        /* 지도 시각화 우측 상단 툴바(전체 화면 버튼 포함)를 왼쪽으로 이동 */
+        [data-testid="stPlotlyChart"] .js-plotly-plot .plotly .modebar,
+        .js-plotly-plot .plotly .modebar {
+            position: absolute !important;
+            right: 36px !important;
+            z-index: 20 !important;
+        }
         @keyframes snowmanDance {
             0%, 100% { transform: translateY(0px) rotate(-6deg); }
             25% { transform: translateY(-8px) rotate(0deg); }
